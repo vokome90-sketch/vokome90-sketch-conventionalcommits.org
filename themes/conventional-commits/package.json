@@ -26,9 +26,9 @@
     "autoprefixer": "10.4.12",
     "cssnano": "5.1.13",
     "sass": "1.55.0",
-    "postcss": "8.4.18",
+    "postcss": "8.5.10",
     "postcss-cli": "10.0.0",
-    "webpack": "5.74.0",
+    "webpack": "5.106.2",
     "webpack-cli": "4.10.0"
   }
 }
